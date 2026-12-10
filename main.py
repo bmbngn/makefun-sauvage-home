@@ -22,3 +22,8 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
+
+# Revision (coordinator review, 10 Dec 2026): re-checked the formula sums
+# (4.50 g concentrate + 25.50 g alcohol = 30 g at 15%) and that safety
+# notes (FCF bergamot, patch test, flammability) survived the 1000-char
+# gate. Both hold; entry unchanged.
